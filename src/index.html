@@ -1,0 +1,409 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-300">
+ <div class="  py-20 w-full ">
+    <div class="max-w-4xl mx-auto">
+    <h1 class="text-4xl font-semibold text-gray-500 ">From the blog</h1>
+    <p class="mt-2 text-gray-600 ">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmxvZ3xlbnwwfHwwfHx8MA%3D%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                 Boost your conversation rate.
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQA2gMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAAAQIEAwUHBgj/xAA4EAACAQMCAwYDBgUFAQAAAAAAAQIDBBEFIQYSMRNBUWFxgQcikRQyQqGxwSMzguHwUlNiouJy/8QAGQEBAQEBAQEAAAAAAAAAAAAAAAEDAgQF/8QAHxEBAAIDAQEAAwEAAAAAAAAAAAECAxExQSESEyJh/9oADAMBAAIRAxEAPwCeAwSwGCuEcDwPA8AJIaQ0hpECwPA0hhUcEkgDKSy2sAGB4K7v7OFRU5XVFSfRc6LEJRnFThJSi+ji8phRyjSGPARHAYJ4DAEMBgngMAQ5Q5SQARwHKSwMEopYDBICoSQwABokJEgKQANAAYGNEUsEkCGAIeAwMChq+o0dLsal1Xe0ei75PuSOU3mq3+oV5VLm4qTcvwZeEvBLoes+I8qtWrp1lTeVUcpOPnsl+rNzw7wHp7owldSqVqj3b5mkvJHFrabY6beCoU7S1iri7uHGr+GlTW7910N9p/Edg1GTqXdKafzxW+f+WV3nVLLgHhupQlGWm0OZr7zhl59S8+DeH7eioQ0+g3FYzydTOZiWuvHgtF123u5Qoyq89STai8Yb9fY3pqOJ+F7XS9Y07VNMpulB1lCtCGUt+jNujSk7hhkjUhDBDO2aIxgBEB4ABAMAEAxFAPAAEMYhgUx4AZF0EAwAESBIYDAEPuA8bxdRnV17T5JJxUOVeT5t/wBj2Wn6lQsYRjVU5NLGILJ5/VLOdvdRuo70JVOeXNLpPONl6L9D0Nvomn6zaw7dfM1vlvDz6M8t53OntpX8YhttG4wsa1eVvGM41Ftiaw36F3UuKdPtZxo1XPtJPaMYuUvojUUdG03T763VKlB1YYw1np7mbVeGbPU76pVlHlrKecqTXtt+hP8AHevVfXbujqFpTjQ5mnWjnKa78lcz3Glw0+kqVKtUnh5bnLmaXhlmA2xceXN0ACGasQAAAgGACAYgFgBgUAIABowAYRUGIZFAxIlgAJIgupIBjEhgazXaadm55fyzjld3UnpV72FrKcqyhCHUjrPLdWl3Y0J8112DqKK3cd9n9VseFsNcqUa9OF1+GSU4+KTPPlpPYerBfyW+1fiSvXq0amh3cqM0/n5mvn8M56f3NxofFXPQgr/UFK8nPZyaSa8Nv1NlaV4XVGNbTq9CDksuMopoq686MNPVKrGnUuakko8kO/PRYM9vVv5tsvtc686ilJS2SeGIp6ZRqULWKrfzHvJeHkWz0441V8/JbdjGIDtmeADI2gEADwAhDABAAAAxDKBDEhhFUAAihDEgAkhkStfahaWFPtLutGCfRdW/RFiN/CZiOrffsazWtds9KpSVSanc4+SjF7t92fBeZ5nVuLLm65qNhF29Lp2jeZtfsecnDfme8u9t5z6m9cE9swvnjkN7wnrtWhxJUnqE1KnqDUKknsoy/D7dx6Hi3gyneyldWn8G46yWNp+q8fM55Ug1hnZeENVoazw7TuLirFVaD7Gun15ktnjzWGXJjgx5Zckow1TTrjsV21GfRf6X6dx0DhLTpp1L/Uakq040ZPnm9qax+X9jLxrq1XSLDtrTSoVqU3iVW4eOXzUV3eefYpcJcSXWpVKmlXlKgrO6oyTqUY4lDOFnOd1ueb9P9PZ+7+Hos7J9zWzGmc0p3mqcNX1axjVz9nqOnOlNZhLHevDPXbxPS6bxlZXCjG8hK2q9HL70PqaTjmHnjJEvTIZjo1qVelGrRqRnTksqUXlMyGbswQgAkxAmDAYhAAxAADAQ11KBDAMhFQYgIpgxZBsDQcXa9LRrSCt1F3Nd4hndRXfLzOfyvK15Xda7qTq1Z9ZSeTZcf3Dq8Quk5ZVGlGKXg3u/1Ro6XcbYvks8kbhtljHRCksrHcV6VR43MqqLoeuJ28U10OXrH6M9H8PNYjpPENOFfCt7pqjUb7m38r+u3uedk84a7iFTukiTG1idS+g9e0Shf6fVt69NSpzTXocx+HVGel8ZPTLp5lDtaUXJ9U48y92dM4D1lcQcNUa1SXNXpfwa+XvzJdfdYZzDjSrU0vjy4r2mI1rfsq0ctpNrL38sbe55p69tZ3C/8W9JVvqNtqNKOIXMezqP/nHp+Wfoc6n8szu3FFChxZwS7qy356SuKXjGS6p+a3TOFXC/EkaVncMLxqz0XA+pzo6p9hlJujcJ4i+6a3z77nQU/M5Bo1z9l1iyrd0a0c+7Ovd7MMndt8fEwEhmbsDEAAAAAAAZAADIFD3DA0MIpgRGRQxMBSA5RxhLm4mv31xOK+kIooQ6InrVxG71u+rw3jOvJxflkhHpk3xuMjNFtJoyRksGCTzHZ4Zip1cPDNfy0w/DbZReVgE+sfoYKczJnPRne2cw9x8JdcWlcR/Ya0sUL9Km8vZTWeR/m17k/ifQdLja4qYWKlClL1/xnhO0akpwbhNNOMk8OL7n6nvON9QjrGnaHrnNmVzayp1mtuWpBrm9H8zMskfdtsM+N98HdTdSlqOjV3zRp4r0ubfMZPE/+2/uc64rsHpuu39k1iMK0nD/AOXuv1Nx8N777FxnZJvl7eM6Ekk98rP5OK92S+LdNUeK3OPSrQi367nNJaZavB1Kjj80XiUd16nZ7GurmzoXEXmNWnGa90mcUqtNdDqnBVy7jhuzy8ypxdJ/0tpflgzyOqxqHoB5IDM3SWQEADDIgAbAQwAZEZQyRFDwEVBDYEUjHXTlSqKPVxaX0MjIv9wOIyi4VHGTy4yafrks/gTIajNTv7qUY4i602l/Uya/lr0N8bi/iLfyrJW5sTe5mnL5Cs/vsmSSkLlKp5meNTJRpPBnUjSlvji1Vjn7s9TbWd9KroFzp825KhcQuqS69VyTWPDeEvZmhzklGbj0zvs10yi2ncFI1La6feOy1G1u4vHY1oVObKWykm/riTz7G8+LN123FU0nlU6MI48Orf6nk3LtISTe8s5fm/8APosmfiS+lqOpVLqWc1FDr5RSf5pmNJ62yRvTVSedvM6L8Nq/NpdxQz/KrZ9mjnKWWj2Pw4r8mq3dt/u0eZf0v/1+RJ+xs9dHQyCJGYYxAAwyIAHkEIeAGMSRJFAuowAIpZDI2JkUiFR8sJPwRNkXjvWUBxOtLmq1G++cn+Zni80UGrW7tdUvKH+itNe2SNN/wzbH1xk4xz6MwJZ3M9XozDHPiS/XVeJU8p7ozNmLmJRzgsfEn6mmJy+ZeAsj2aZ05hnpy2e72X+f29zDX++l4IKT35W8dxCq8zl6nEetJnehBbm44Puew4lspZwpzdN+kotfrg0q32RYtq32S8t6ieOSpGb9mPE9duQ8kIS5oqS6NZJJmSpIBIYDAQAMaYkMoZIjkYDQwQwikxMAAiyL6AAWXJeKtuItQx/vfsilQ/lsANcfXN+I1+hhXQAJfq04mkS7gAsOZRYk9wAp4beJxa6kH972ADieO6k210ZKFSTjJPDygAQS7bpk3PTrWcusqMW/oWV1GBmGNCABgAAA0AFDGmABEsjAAP/Z" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Michale Foster</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">CTO/CO-FOUNDER</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+
+
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1505330622279-bf7d7fc918f4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YmxvZ3xlbnwwfHwwfHx8MA%3D%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                10 Tips for Responsive Web Design
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAMAAzAMBIgACEQEDEQH/xAAcAAEAAQUBAQAAAAAAAAAAAAAABwEDBAUGCAL/xAA8EAABAwMCBAQEAwYEBwAAAAABAAIDBAUREiEGMUFRBxNhgSIycZEUQqEVM1JyscEjYrLRCBYkJ0NTkv/EABkBAQADAQEAAAAAAAAAAAAAAAABAgMEBf/EACARAQEAAgMBAAIDAAAAAAAAAAABAhEDEiExE0EEInH/2gAMAwEAAhEDEQA/AJxREQEREBERAREQERU5AkoPmaRsUL5JDpYxpc49gFFfH/HVypoIILbK2kfUM8wlu72sPLfoT6L74+8RmUb30dokEhDS17XwZZICDnc9PoocrLjPXPikmle8NjEYLt9hsAqWtcMf3WW67TGV76ieSRzydRLiS49yeqRzvjnElFOY5WDIfGcOafQ9Fp8GUnIc3psOayKWZtP8I+EH0yUmk+pHsXibfaGSN1we2tpuTw8BrwPQjr9VLvDnENBxDQCrt8mRyew/Mw9iF5ofIJI8j4ce5XS8C8RVdkukH4aVrKaWRoqWPALXMzjJ6gj0Vt6VuO3okKqo3kqqWYiIgIiICIiAiIgIiICIiAiIgIiICoRkYVVRB5z48tksfFUtOw656mTLQNg0EkAfQALobJwbSQQtE7WyyYy4uHVbbjy0uPH1nmx8NUS1vq4NJI+wW3pW4dgg55Ll5Ld6d/D167rUv4Xt724NPGPoFhycAUM5Ok6M+i64NxzX0ZI4xl72tHcnCpjtplrSL7z4dPt9HJPRXDW5u5ikj2x6FcbExwcQ1zRp+YE7E52H3U4XN0dVTvjiljkD2n5XgqEaiimp+JpKFgcXmURtb/FqOy1wzt3Kw5MZNWPUVhqG1VkoJ2PL2yU7Haj1+ELPWv4eoP2XY6GhJyYIWsP1xv8Aqtguhx0REQEREBERAREQEREBERAREQEREBUVUQc/xZRtqGW6p0/4lLXRvY7tq+A/6lF/EVvr6Yz1FBLcpZWDUHibAeT/AA/RTFd4hLQv1ZwxzJNv8jg7+y5aWAAuaRnJ3BWPJ5durgnaac5w/wDtSotLWSzOdUEEZlxn9FxclorrjU1brjPIKlv7mKd7vLcc9QOmOykt1TS0L5XzysY2Noc8DmAfRfEE9NcvLnpNM0Z21AcljL+3VljNarnuG+HqqnInkEHlt5PjaWn6YPRamqtkMnH9XNUtnMP4djA6HYse8Oa1xPTr7lSFW1kdNDocRnlha+3Qfib1LBBGTJNGx73actDQcDfoQd1M9vis1NdvjuuHmyNslE2Z5fI2FoLzzdgc1sVbp4mwwRxN+VjQ0eyuLqnx52V3bRERSgREQEREBERAREQEREBERAREQEREFCMhcfeT5EkxAOzjtjuuxWg4mpWmD8QHYIIDhjms+WbxbcOWsnCzSCeUuMVRMdtQbFzA6ZKvsuFVShsdNbXxBxyRrZ9zvlVqvKqY3NkkcwA82nCwJJbZRwu0TEOH5icrl909G9dertzrWTyZfjl36rteB2sdb3yAfGHBpPtnH6qJIKiS514goWuLBu+Z3ID07qVeD6qnorcyGV4jEs/lxF3J7scs+xWvDL2c38i/0dWFVUHJVXS4RERAREQEREBERAREQEREBERARFQndBVFgXK8W61Na65VsFNq+USPAJ+gXNXzxO4YtFPr/HCrlPyw0wLne/ZB2ZXI8W3duaikpiXvoWMnqg0ZwxxI5dxjOOwUX3nxav12eRbgy10nIaQHyuH1Ow9vutn4O1ElZU3uacukkkfGXF5ySMdSU69vEy9btsK2kgq2+YyRzGuGWuY7Zw/oVzclg/E1GkySObnqV0lda63h+6Op6GM1VvncXtp2nL6bJ7fwf0XVWWyNa1tXWtHxbsjBz91zTiz7adv5uPrv9tNw9wy2GBhcwxQH0+J60XirfmUkdHZqA6JYpGVDwz/x6TlnvkZ9l39/usVotdVXVBAZAwkDuejR9V55uFTPX1ktXVO1SyPL3FdeHHMY48+TLk/x6B8POL4+KLQDLhlwp8NqIx17OHoV1y8jtqp6aoikpZ5IZg7Z8Ty133ClLhDxVrKeSOk4jb58JOBVMA1j+Ycj7JZpVMyLEo7jR10bZKKrhna4ZBjkBWWqgiIgIiICIiAiIgIiICIiAok8X+Na+3XCKyWaofTvDWyVM0bsOweTQem25I7hSpWTspaaaolOGRML3fQDK8u8Q3WW/Xmouk+A+ofkhvIANDQPsApgwp6ieqmfNPLJK/q57i4/crBLcuc8jfsshztLo291Qs3cpS+GBSd4Xw1VLZKuek0NqK2RzYpJG5azSOeOvNRtp2U5+HdPE3gy21BIAa2Rzyeh1H/ZWxnquV8RRWOro7vXMrKmWSqbM5k0pcQX4PP6ei3HhfcL5T3urjtkD57VjVURE4Yx3RzegcevdajiuoE96r6iAt/6iX4dvTH9lMfDsVu4d4KiqmDTTtg897nc37Z/UrTJSI/8T7lU1FdBQzv3jb5z4Wn4YyeQ+uM7+q4fAxhZVyrprlcKiuqCTJUSF59M9PbZYFTL5bC48uw5k9gqVdajha6qDmajgfmOd1mNZsNsFW6dvksBkx5jtzhXnyANJccADLj2QGvfFI2SOR7JGHLXscQ5p9COS622+JnEtrY1ktYytYOTapgJ+moYPucrj4C9zfMeNDT8jT0HcrEqXs8zBlH3yoHo/wAPOMW8X26aZ0P4epp3hssYdqG/JwPY4P2XXKHfANzPNuoaRqMcWoDrgu3/AFUxKlSIiKAREQEREBERAREzhBxXi3c327hGVsRw+peIvbmf6Lz53I5Z5dlKPjhdI57lRW2CV2unaXSgO+EF2MAjvjf3UVTOMY1dzurQW61wa9pHor43cD6LEuDtUGtvUDCv0r9VPE89t1IuKXKOpdbvCyMNcWl7SMj/ADYz/VRGe3dSFdq3/t5aYmHaR+D7NCvjPVcvjh6oklx56WnHqVIPiRdfwdntPDFO45ZTRyVOOgAw1vuQT7BcGzyxUQ+d+681uv8AlyM/orl9uUl1u1VWyHLppDpHZo2A9gFbL6iMEuxtkep7LHjb503mO3ij+XPMlXTnX5bDnq4qssgiYTgBZrMeSpDcyyc87NXzU1OZI4mt1gDUWAcz0yte55nqmkk6W7n2Wbb2Pe10p+EyHJPXCbSvBr3ODq2UuceUEedvrhVkOluGwBg/X9FXzIqYaQ7T1LWjJP1WNLWNefhyPq8f2QTX4B0hFDda/cB8rIWgnkWjUf8AUFLKjjwKEP8AyfI6PT5pq3+aRzJw3GfbSpHVKCIigEREBERAREQFbnljgidLM9scbBlznHAAVxcv4lXH9ncH17wAXTN8kZ/zbf0Qefr/AFr7lfK6rknM5kncWy4xqbnDTj+UBa6oyWEO37YX2OXMk9yviU6RlXgwZDqpC0825CuWx2qjaP4dljVEgEjs7B3NUtszWNLC78ygbQn4gt/NXNl4WttNneOokJHbZc4Tnlv9FbbNidjNWGb7eqvLqos3GfUuG2rlzVlj8DzCN3DYeis1UvmSNhztzd9FQPJkG/wjf6JllskZOpsEZcTudytRVVTpXkA7KtXUF50tzhYmNIz6KlqV+lic+Nwad5Dpz2A5rcB0UcYBcAOQ9l1HBHAb6ylir7sHNpiAWQA6S8dz2C6Ljx9s/YEULbfl8REdLLEzRHAewxsqflkum04bcbkjHXSluA3Ue7zn+qtSM1nkR9AsqUANzkAdwFbs0kUd7onyanMbUMLs/wAy0rFP3g1Zaiz8KvNYySOSsqDUCOTmBpa0f6crvlbjIc1rm8iMq4qAiIgIiICIiAiIgoThRp45VgjstFSZw6afV7AKSyoT8dqtkl5t9HE7VLHAXuaeTQTtn7FTPojV5Iy44+6xaiZpacEq+IWjBf8AG7q4r5mhD4y1oAVhuuBOGae8k3Grl1Njlw2nxscDm4/2XfVXDNsrv39FA4gYz5Yyuc8OLjS09KLZNI1k5eSwEY1/Q9SpHhaI26pNh6lcHJ3uT0eK4TBGHFPB9ptNAZoqiohmef8ADjLtWs+/RcWaF/5X9cjIUgeJtQx9zooGHU5kHmPOdhqJwPsFx2V2ceNmPri5cpcvI1scE4fIXaXPc7J3Vmd0sYLS0gnbbdbfSM5690wMY6LTTNzr/MALjG5o7ldDwRw+btcI6mtcI7dC7VI5xA14/KPqVjyNYKmHIBDtTd++3+xWUSA0Ach06Ktx3NJxurtNcNRDPAWRSsk0tz5MLhsB/EVFvE/E9beR5EcbYaKFx0QZzqI6nt9FoDPLTFzqeR0TJBplEZ06h3VozAbE7Dks8OHrd1tnz3LHUWjJyLCdPUOXSeG9p/afGtuie3XCyUSva7cFoGVy0sw1bAYPZTl4H8OmCiffahgD5h5UA6ho5n+3sVpawSsBgYCqiKoIiICIiAiIgIiIKHuvPnjFHLFxzO57TplgjLHHljdehFFPjzbw+gt1wY3445DG53oRkfqpn0Q4HABUIc/O+GqjXDAQuB5q8Ft7AzBiLmuByHB24K2h4zv8VM2B1UJGtGAXs+L7rXF3orEuAfi5noq5YypmVnxmyVMlS7zqmQySOA3cVQOGOa1znOAwDy5L4jqHtJ1Dkp2itmX43XyZFiNqtXMe6uF4J2UoVnzJHhpw4EFp9VWOoEkYPI9QrZdlWiCHF7evzDugu1BzD65WDrzEO7DgrLc4Pb6LDz8ZAHzAhRUsq2U0lwqoKWBuuaWUMY31K9b2C2ss9morfGfhp4msz3IG5+6iXwH4WgfHNxBVsL5opDDTgjYHALnevPH3U1YVaKoiKAREQEREBERAREQFquJLJScQ2ma21wd5UvJzebHDk4Laogge9eEF5o9T7ZPHXxjk3928+3JcLdbRdbO8tuduqKcj80kZ0/8A1y/VeslZqhCYZDUNa6INJcHAEYUyjyA57nD58Ds3mvlrSHZaS31O5XQ8VCmfdquWmhjjjfK4tawacDK518isPos/K37qrmNaBndfJMreTeXNw9UYATlzjsguuZQwRsNWZhrZrHlgHG5HX6LCfXQh+ImyFnQvwD+ixqyrmqQxsryWx5axvYZyviKPO6om1sWVDHD4d/7L61LA8vqrcjnDk7CnaGyduNlsuE+HKjiW/U9upZGsdIdTnF3yMHzHC5pz5C0N1kgLZ8M3qo4evtHdqU/4lPJqc3Pzt5Ob7jKbHr21W6mtVup6ChjEdPTsDGNHbue5PMnqTlZisUVVHW0UFXAcxTxtkYe4cMj+qvqAREQEREBERAREQEREBERAXN+IFe+38L1ckTSXSaYsj8uogZXSLk/E24tt/CdWHY1z4iYCOeef6AqYPPl6fqfI/sStNoyxqzpWvqqeY6sNjGcn1WKMdFYWpQWuBBcMjGxwtra+GL9dbS6uoLe+pj1mNuhwDnHHMA8x6hampLIsSOBc3AyMrqLXx7fIqWCloXU9JTwN0sYyPOfU5QcU2lex5bKNLmkgtPQq8BpGFk1r3z1s8kpbrkkdI84wCSSTj7rGLg/lnbuo0LbjgEqwdznursvy4CtA8sqBTC+m81QkZVQg9HeA9+fdOEnW2ocXTWyTy25/9R3Z9tx9AFJqiP8A4eaGjHDtbcInPNZJOYZgXfCA3Bbge6lxQCIiAiIgIiIP/9k=" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Sarah Johnsonr</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">CTO</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://plus.unsplash.com/premium_photo-1683309565422-77818a287060?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmxvZ3xlbnwwfHwwfHx8MA%3D%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                 Understanding AI and Machine Learning
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZmVzc2lvbmFsJTIwbWFufGVufDB8fDB8fHww" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">David Lee</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">Co-Founder</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmxvZ3xlbnwwfHwwfHx8MA%3D%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                A Beginner’s Guide to PHP
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cHJvZmVzc2lvbmFsJTIwbWFufGVufDB8fDB8fHww" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Emily Roberts</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">CTO</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://plus.unsplash.com/premium_photo-1661339265887-be15949790ff?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGJsb2d8ZW58MHx8MHx8fDA%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                 CSS Tricks Every Developer Should Know
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cHJvZmVzc2lvbmFsJTIwbWFufGVufDB8fDB8fHww" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Michael Brown</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">CTO/CO-FOUNDER</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1432821596592-e2c18b78144f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGJsb2d8ZW58MHx8MHx8fDA%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                The Rise of No-Code Platforms
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1589386417686-0d34b5903d23?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHByb2Zlc3Npb25hbCUyMG1hbnxlbnwwfHwwfHx8MA%3D%3D" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Nadia Hasan</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">Lead Developer</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmxvZ3xlbnwwfHwwfHx8MA%3D%3D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                Building Secure Web Applications
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/flagged/photo-1553642618-de0381320ff3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHByb2Zlc3Npb25hbCUyMG1hbnxlbnwwfHwwfHx8MA%3D%3D" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Tanvir Hossain</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">UX Designer</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1718039006696-b653fe660e3e?w=294&dpr=1&h=294&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXRodW1ibmFpbHx8MzUwMjMzMnx8ZW58MHx8fHx8%2C%5Bobject+Object%5D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                Top 5 JavaScript Frameworks to Learn
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1495603889488-42d1d66e5523?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fHByb2Zlc3Npb25hbCUyMG1hbnxlbnwwfHwwfHx8MA%3D%3D" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Farhana Sultana</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">Marketing Head</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1584528229963-83c61bbe926f?w=294&dpr=1&h=294&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXRodW1ibmFpbHx8OTMwNjI1OXx8ZW58MHx8fHx8%2C%5Bobject+Object%5D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                 Improving Website Performance in 2025
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://images.unsplash.com/photo-1543132220-3ec99c6094dc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHByb2Zlc3Npb25hbCUyMG1hbnxlbnwwfHwwfHx8MA%3D%3D" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Imran Chowdhury</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">Software Engineer</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    <div class="mt-8 space-y-20">
+        <article class="flex gap-6 relative isolate flex-col lg:flex-row">
+            <div class="relative aspect-video lg:w-64 lg:shrink-0 lg:aspect-square sm:aspect-2/1 hover:brightness-125">
+                <img src="https://images.unsplash.com/photo-1454942901704-3c44c11b2ad1?w=294&dpr=1&h=294&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXRodW1ibmFpbHx8MTcyNTQzOXx8ZW58MHx8fHx8%2C%5Bobject+Object%5D" alt="photo" class="size-full object-cover rounded-2xl absolute inset-0">
+                <div class="absolute inset-0 rounded-2xl ring-1 ring-gray-800/20"></div>
+            </div>
+
+          <div>
+              <div class="flex items-center gap-3 ">
+                <time datetime="2025.." class="text-gray-500"> Mar 16,2025</time>
+                <a href="#" class="relative z-10 rounded-full bg-gray-50 py-1.5 px-2 font-medium text-gray-600 hover:bg-gray-100">Marketing</a>
+            </div>
+            <div class="group relative">
+              <h2 class="text-2xl text-gray-900 group-hover:text-gray-500">
+               <a href="#">
+                <span class="absolute inset-0"></span>
+                 How to Start a Tech Blog Successfully
+                </a>
+                </h2>
+                <p class="text-sm text-gray-500 mt-3">Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                  Incidunt vitae, debitis nam facere ducimus officiis maiores
+                   commodi sit ut repellendus!</p>
+            </div>
+            <div class="border-t mt-5 border-gray-900/20 pt-5 flex gap-6 relative">
+              <div class="flex">
+                <img src="https://media.istockphoto.com/id/2164732058/photo/mature-business-and-man-with-tablet-outdoor-for-communication-research-and-typing-email-on.webp?a=1&b=1&s=612x612&w=0&k=20&c=TvDlQXszOaxSi6n1U_hHGbVMGqAS_oXVx4JoeCBawm4=" alt="user" class="size-12 rounded-full">
+              </div>
+              <div>
+            
+                <a href="#">
+                    <span class="absolute inset-0"></span>
+                <p class="font-semibold text-xl text-gray-900">Shahnaz Rahman</p>
+                </a>
+                <p class="font-sm text-gray-600 mt-2">Growth Manager</p>
+              </div>
+            </div>
+          </div>
+        </article>
+    </div>
+    </div>
+ </div>
+  </h1>
+</body>
+</html>
